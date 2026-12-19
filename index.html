@@ -21,11 +21,11 @@ html[lang=uk] .e, html[lang=en] .u { display: none; }
 .wrap { width: 100%; max-width: 920px; margin: 0 auto; padding: 0 24px; }
 header .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
 .name { font: 700 20px var(--mono); letter-spacing: -.02em; }
-.lang { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--card); }
-.lang button { border: 0; background: none; padding: 8px 12px; font: 600 12.5px var(--mono); color: var(--muted); cursor: pointer; }
-.lang button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+.lang { display: flex; gap: 8px; }
+.lang button { min-width: 42px; padding: 7px 10px; font: inherit; font-size: 13px; font-weight: 600; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+.lang button:hover { color: var(--ink); border-color: var(--ink); }
+.lang button[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--sage); outline-offset: 2px; }
-.lang button:focus-visible { outline-offset: -3px; }
 main { flex: 1; padding: 56px 0 72px; }
 h1 { margin: 0 0 32px;font-size: clamp(30px, 5vw, 44px); line-height: 1.14; letter-spacing: -.025em; }
 .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
